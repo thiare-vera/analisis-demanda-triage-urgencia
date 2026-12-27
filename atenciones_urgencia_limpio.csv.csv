@@ -1,0 +1,501 @@
+ID_Atencion,Fecha,Hora_Ingreso,Turno,Edad,Sexo,Categorizacion_ESI,Motivo_Consulta,Tiempo_Espera_Min,Destino_Egreso,CUMPLE_META_ESI
+URG-10001,2026-10-21,8:47,Día,87,F,ESI 3,Respiratorio,62,Alta a Domicilio,FUERA DE META
+URG-10002,2026-10-18,7:27,Noche,92,F,ESI 2,Cardiovascular,5,Derivación Hospital Base,CUMPLE
+URG-10003,2026-10-18,13:28,Día,90,F,ESI 4,Fiebre / Infeccioso,30,Alta a Domicilio,NO CRITICO
+URG-10004,2026-10-09,9:48,Día,45,M,ESI 3,Respiratorio,21,Alta a Domicilio,CUMPLE
+URG-10005,2026-10-26,3:29,Noche,71,F,ESI 3,Otro / Consulta General,44,Alta a Domicilio,CUMPLE
+URG-10006,2026-10-21,17:55,Día,85,F,ESI 3,Respiratorio,19,Alta a Domicilio,CUMPLE
+URG-10007,2026-10-10,23:54,Noche,82,M,ESI 3,Respiratorio,37,Hospitalización,CUMPLE
+URG-10008,2026-10-06,12:13,Día,78,F,ESI 4,Neurológico,117,Alta a Domicilio,NO CRITICO
+URG-10009,2026-10-18,18:10,Día,88,F,ESI 3,Dolor Abdominal,55,Alta a Domicilio,CUMPLE
+URG-10010,2026-10-25,19:14,Día,9,M,ESI 4,Fiebre / Infeccioso,81,Alta a Domicilio,NO CRITICO
+URG-10011,2026-10-31,16:45,Día,19,M,ESI 3,Cardiovascular,40,Alta a Domicilio,CUMPLE
+URG-10012,2026-10-08,18:34,Día,47,M,ESI 3,Trauma / Heridas,52,Alta a Domicilio,CUMPLE
+URG-10013,2026-10-05,15:05,Día,88,F,ESI 4,Fiebre / Infeccioso,49,Alta a Domicilio,NO CRITICO
+URG-10014,2026-10-03,13:38,Día,88,F,ESI 5,Trauma / Heridas,47,Alta a Domicilio,NO CRITICO
+URG-10015,2026-10-25,11:41,Día,1,M,ESI 3,Dolor Abdominal,25,Derivación Hospital Base,CUMPLE
+URG-10016,2026-10-29,18:32,Día,82,M,ESI 4,Trauma / Heridas,43,Alta a Domicilio,NO CRITICO
+URG-10017,2026-10-07,9:48,Día,77,F,ESI 3,Otro / Consulta General,48,Alta a Domicilio,CUMPLE
+URG-10018,2026-10-01,8:23,Día,8,F,ESI 4,Fiebre / Infeccioso,69,Alta a Domicilio,NO CRITICO
+URG-10019,2026-10-19,22:05,Noche,17,F,ESI 4,Fiebre / Infeccioso,137,Alta a Domicilio,NO CRITICO
+URG-10020,2026-10-31,16:16,Día,92,F,ESI 3,Cardiovascular,28,Alta a Domicilio,CUMPLE
+URG-10021,2026-10-22,17:28,Día,9,F,ESI 5,Trauma / Heridas,108,Alta a Domicilio,NO CRITICO
+URG-10022,2026-10-19,16:37,Día,30,F,ESI 3,Respiratorio,55,Alta a Domicilio,CUMPLE
+URG-10023,2026-10-02,20:04,Noche,70,F,ESI 3,Dolor Abdominal,51,Alta a Domicilio,CUMPLE
+URG-10024,2026-10-30,20:36,Noche,25,M,ESI 3,Fiebre / Infeccioso,71,Alta a Domicilio,FUERA DE META
+URG-10025,2026-10-22,13:27,Día,8,F,ESI 3,Fiebre / Infeccioso,18,Alta a Domicilio,CUMPLE
+URG-10026,2026-10-11,19:06,Día,55,F,ESI 3,Respiratorio,43,Alta a Domicilio,CUMPLE
+URG-10027,2026-10-15,10:59,Día,84,F,ESI 2,Neurológico,6,Alta a Domicilio,CUMPLE
+URG-10028,2026-10-27,0:05,Noche,63,M,ESI 5,Fiebre / Infeccioso,102,Alta a Domicilio,NO CRITICO
+URG-10029,2026-10-28,13:03,Día,59,M,ESI 3,Respiratorio,39,Alta a Domicilio,CUMPLE
+URG-10030,2026-10-23,22:50,Noche,38,F,ESI 3,Neurológico,29,Alta a Domicilio,CUMPLE
+URG-10031,2026-10-02,16:34,Día,8,F,ESI 2,Cardiovascular,18,Alta a Domicilio,FUERA DE META
+URG-10032,2026-10-03,20:04,Noche,16,M,ESI 4,Cardiovascular,70,Abandono / No espera,NO CRITICO
+URG-10033,2026-10-19,10:38,Día,27,M,ESI 2,Trauma / Heridas,13,Derivación Hospital Base,CUMPLE
+URG-10034,2026-10-11,10:25,Día,59,F,ESI 2,Respiratorio,5,Derivación Hospital Base,CUMPLE
+URG-10035,2026-10-19,23:04,Noche,9,M,ESI 3,Trauma / Heridas,28,Hospitalización,CUMPLE
+URG-10036,2026-10-12,11:28,Día,86,F,ESI 4,Neurológico,108,Alta a Domicilio,NO CRITICO
+URG-10037,2026-10-10,21:06,Noche,71,F,ESI 5,Respiratorio,89,Alta a Domicilio,NO CRITICO
+URG-10038,2026-10-10,16:45,Día,33,M,ESI 3,Neurológico,31,Derivación Hospital Base,CUMPLE
+URG-10039,2026-10-28,4:40,Noche,17,M,ESI 3,Dolor Abdominal,20,Alta a Domicilio,CUMPLE
+URG-10040,2026-10-09,9:28,Día,10,F,ESI 3,Trauma / Heridas,15,Derivación Hospital Base,CUMPLE
+URG-10041,2026-10-23,21:34,Noche,6,F,ESI 2,Trauma / Heridas,18,Hospitalización,FUERA DE META
+URG-10042,2026-10-29,21:55,Noche,72,M,ESI 2,Trauma / Heridas,8,Alta a Domicilio,CUMPLE
+URG-10043,2026-10-14,23:47,Noche,26,F,ESI 3,Gineco-Obstétrico,75,Hospitalización,FUERA DE META
+URG-10044,2026-10-01,9:59,Día,35,F,ESI 3,Otro / Consulta General,57,Alta a Domicilio,CUMPLE
+URG-10045,2026-10-23,7:55,Noche,40,M,ESI 2,Cardiovascular,19,Alta a Domicilio,FUERA DE META
+URG-10046,2026-10-28,10:01,Día,36,F,ESI 4,Dolor Abdominal,65,Alta a Domicilio,NO CRITICO
+URG-10047,2026-10-17,13:53,Día,23,M,ESI 3,Otro / Consulta General,22,Alta a Domicilio,CUMPLE
+URG-10048,2026-10-09,3:38,Noche,78,M,ESI 3,Neurológico,40,Derivación Hospital Base,CUMPLE
+URG-10049,2026-10-04,13:36,Día,67,F,ESI 3,Respiratorio,42,Derivación Hospital Base,CUMPLE
+URG-10050,2026-10-18,18:47,Día,86,F,ESI 4,Respiratorio,85,Alta a Domicilio,NO CRITICO
+URG-10051,2026-10-20,11:54,Día,52,M,ESI 2,Respiratorio,16,Derivación Hospital Base,FUERA DE META
+URG-10052,2026-10-18,8:26,Día,52,M,ESI 4,Dolor Abdominal,52,Alta a Domicilio,NO CRITICO
+URG-10053,2026-10-01,11:13,Día,60,M,ESI 3,Trauma / Heridas,56,Alta a Domicilio,CUMPLE
+URG-10054,2026-10-22,10:30,Día,37,F,ESI 4,Otro / Consulta General,51,Alta a Domicilio,NO CRITICO
+URG-10055,2026-10-21,17:05,Día,29,M,ESI 4,Fiebre / Infeccioso,116,Alta a Domicilio,NO CRITICO
+URG-10056,2026-10-05,1:15,Noche,54,M,ESI 5,Cardiovascular,78,Alta a Domicilio,NO CRITICO
+URG-10057,2026-10-19,9:44,Día,14,F,ESI 3,Dolor Abdominal,24,Alta a Domicilio,CUMPLE
+URG-10058,2026-10-08,9:44,Día,59,F,ESI 3,Respiratorio,30,Alta a Domicilio,CUMPLE
+URG-10059,2026-10-15,17:35,Día,71,M,ESI 4,Otro / Consulta General,86,Alta a Domicilio,NO CRITICO
+URG-10060,2026-10-06,18:30,Día,67,M,ESI 3,Fiebre / Infeccioso,55,Alta a Domicilio,CUMPLE
+URG-10061,2026-10-08,11:04,Día,70,M,ESI 4,Respiratorio,72,Alta a Domicilio,NO CRITICO
+URG-10062,2026-10-05,10:44,Día,43,M,ESI 3,Respiratorio,41,Alta a Domicilio,CUMPLE
+URG-10063,2026-10-14,5:53,Noche,39,F,ESI 3,Gineco-Obstétrico,57,Alta a Domicilio,CUMPLE
+URG-10064,2026-10-31,12:48,Día,46,F,ESI 3,Gineco-Obstétrico,41,Alta a Domicilio,CUMPLE
+URG-10065,2026-10-14,14:24,Día,60,F,ESI 3,Cardiovascular,40,Derivación Hospital Base,CUMPLE
+URG-10066,2026-10-20,15:58,Día,83,F,ESI 3,Trauma / Heridas,16,Alta a Domicilio,CUMPLE
+URG-10067,2026-10-28,14:03,Día,44,M,ESI 3,Dolor Abdominal,44,Alta a Domicilio,CUMPLE
+URG-10068,2026-10-13,11:53,Día,70,F,ESI 3,Fiebre / Infeccioso,45,Alta a Domicilio,CUMPLE
+URG-10069,2026-10-31,12:41,Día,26,F,ESI 2,Cardiovascular,3,Alta a Domicilio,CUMPLE
+URG-10070,2026-10-20,9:08,Día,90,M,ESI 3,Respiratorio,28,Alta a Domicilio,CUMPLE
+URG-10071,2026-10-12,9:38,Día,14,M,ESI 5,Neurológico,86,Alta a Domicilio,NO CRITICO
+URG-10072,2026-10-30,11:43,Día,76,F,ESI 5,Dolor Abdominal,95,Alta a Domicilio,NO CRITICO
+URG-10073,2026-10-21,10:44,Día,73,F,ESI 4,Fiebre / Infeccioso,106,Alta a Domicilio,NO CRITICO
+URG-10074,2026-10-12,15:42,Día,54,F,ESI 3,Trauma / Heridas,36,Hospitalización,CUMPLE
+URG-10075,2026-10-04,13:23,Día,56,F,ESI 4,Fiebre / Infeccioso,120,Alta a Domicilio,NO CRITICO
+URG-10076,2026-10-17,22:17,Noche,44,F,ESI 4,Gineco-Obstétrico,139,Alta a Domicilio,NO CRITICO
+URG-10077,2026-10-24,16:20,Día,58,M,ESI 4,Fiebre / Infeccioso,41,Alta a Domicilio,NO CRITICO
+URG-10078,2026-10-15,16:42,Día,63,F,ESI 3,Respiratorio,35,Alta a Domicilio,CUMPLE
+URG-10079,2026-10-26,11:17,Día,67,F,ESI 5,Neurológico,115,Abandono / No espera,NO CRITICO
+URG-10080,2026-10-03,10:26,Día,83,M,ESI 3,Fiebre / Infeccioso,59,Alta a Domicilio,CUMPLE
+URG-10081,2026-10-15,19:05,Día,85,M,ESI 3,Dolor Abdominal,30,Alta a Domicilio,CUMPLE
+URG-10082,2026-10-16,16:22,Día,90,M,ESI 3,Neurológico,36,Alta a Domicilio,CUMPLE
+URG-10083,2026-10-10,11:07,Día,25,F,ESI 4,Dolor Abdominal,98,Alta a Domicilio,NO CRITICO
+URG-10084,2026-10-16,11:37,Día,25,F,ESI 5,Trauma / Heridas,117,Alta a Domicilio,NO CRITICO
+URG-10085,2026-10-12,9:00,Día,71,F,ESI 4,Respiratorio,35,Alta a Domicilio,NO CRITICO
+URG-10086,2026-10-31,8:55,Día,61,M,ESI 4,Respiratorio,31,Alta a Domicilio,NO CRITICO
+URG-10087,2026-10-11,9:03,Día,52,F,ESI 3,Fiebre / Infeccioso,22,Alta a Domicilio,CUMPLE
+URG-10088,2026-10-19,17:03,Día,32,F,ESI 3,Fiebre / Infeccioso,34,Alta a Domicilio,CUMPLE
+URG-10089,2026-10-25,13:38,Día,58,M,ESI 4,Respiratorio,96,Alta a Domicilio,NO CRITICO
+URG-10090,2026-10-10,20:27,Noche,27,F,ESI 3,Cardiovascular,59,Alta a Domicilio,CUMPLE
+URG-10091,2026-10-09,17:10,Día,53,F,ESI 3,Trauma / Heridas,25,Alta a Domicilio,CUMPLE
+URG-10092,2026-10-20,14:02,Día,10,M,ESI 3,Neurológico,59,Alta a Domicilio,CUMPLE
+URG-10093,2026-10-30,11:50,Día,15,M,ESI 4,Cardiovascular,55,Alta a Domicilio,NO CRITICO
+URG-10094,2026-10-21,9:17,Día,77,M,ESI 4,Respiratorio,51,Alta a Domicilio,NO CRITICO
+URG-10095,2026-10-19,21:28,Noche,57,M,ESI 2,Trauma / Heridas,13,Hospitalización,CUMPLE
+URG-10096,2026-10-02,21:47,Noche,87,F,ESI 3,Dolor Abdominal,25,Hospitalización,CUMPLE
+URG-10097,2026-10-19,16:01,Día,23,F,ESI 5,Cardiovascular,113,Alta a Domicilio,NO CRITICO
+URG-10098,2026-10-21,14:17,Día,12,M,ESI 3,Trauma / Heridas,55,Alta a Domicilio,CUMPLE
+URG-10099,2026-10-14,12:42,Día,85,M,ESI 2,Respiratorio,18,Alta a Domicilio,FUERA DE META
+URG-10100,2026-10-27,19:02,Día,52,F,ESI 3,Dolor Abdominal,35,Hospitalización,CUMPLE
+URG-10101,2026-10-27,23:42,Noche,67,F,ESI 4,Trauma / Heridas,46,Alta a Domicilio,NO CRITICO
+URG-10102,2026-10-25,15:28,Día,37,F,ESI 4,Respiratorio,100,Alta a Domicilio,NO CRITICO
+URG-10103,2026-10-23,14:01,Día,40,F,ESI 5,Cardiovascular,106,Alta a Domicilio,NO CRITICO
+URG-10104,2026-10-18,13:14,Día,24,F,ESI 5,Gineco-Obstétrico,163,Alta a Domicilio,NO CRITICO
+URG-10105,2026-10-23,11:45,Día,59,F,ESI 3,Fiebre / Infeccioso,45,Alta a Domicilio,CUMPLE
+URG-10106,2026-10-13,9:38,Día,54,M,ESI 3,Fiebre / Infeccioso,19,Alta a Domicilio,CUMPLE
+URG-10107,2026-10-26,15:52,Día,58,F,ESI 1,Neurológico,3,Derivación Hospital Base,CUMPLE
+URG-10108,2026-10-12,12:48,Día,90,F,ESI 3,Trauma / Heridas,35,Alta a Domicilio,CUMPLE
+URG-10109,2026-10-13,10:49,Día,50,M,ESI 3,Dolor Abdominal,45,Derivación Hospital Base,CUMPLE
+URG-10110,2026-10-26,19:09,Día,13,M,ESI 3,Respiratorio,47,Hospitalización,CUMPLE
+URG-10111,2026-10-15,7:58,Noche,10,F,ESI 3,Neurológico,46,Alta a Domicilio,CUMPLE
+URG-10112,2026-10-09,12:44,Día,41,M,ESI 3,Respiratorio,36,Alta a Domicilio,CUMPLE
+URG-10113,2026-10-29,19:55,Día,30,M,ESI 3,Cardiovascular,30,Alta a Domicilio,CUMPLE
+URG-10114,2026-10-14,23:48,Noche,89,F,ESI 4,Fiebre / Infeccioso,96,Alta a Domicilio,NO CRITICO
+URG-10115,2026-10-01,3:50,Noche,73,M,ESI 2,Respiratorio,12,Derivación Hospital Base,CUMPLE
+URG-10116,2026-10-06,9:05,Día,64,F,ESI 4,Dolor Abdominal,117,Alta a Domicilio,NO CRITICO
+URG-10117,2026-10-05,10:40,Día,37,M,ESI 3,Dolor Abdominal,15,Alta a Domicilio,CUMPLE
+URG-10118,2026-10-06,6:22,Noche,59,M,ESI 5,Dolor Abdominal,168,Alta a Domicilio,NO CRITICO
+URG-10119,2026-10-07,23:54,Noche,74,M,ESI 3,Respiratorio,56,Alta a Domicilio,CUMPLE
+URG-10120,2026-10-23,11:53,Día,78,F,ESI 4,Dolor Abdominal,102,Alta a Domicilio,NO CRITICO
+URG-10121,2026-10-27,21:18,Noche,29,M,ESI 4,Respiratorio,142,Alta a Domicilio,NO CRITICO
+URG-10122,2026-10-20,11:48,Día,81,F,ESI 4,Cardiovascular,47,Alta a Domicilio,NO CRITICO
+URG-10123,2026-10-10,19:02,Día,42,M,ESI 4,Neurológico,41,Alta a Domicilio,NO CRITICO
+URG-10124,2026-10-06,10:50,Día,22,M,ESI 3,Otro / Consulta General,48,Alta a Domicilio,CUMPLE
+URG-10125,2026-10-27,22:51,Noche,60,F,ESI 3,Fiebre / Infeccioso,71,Derivación Hospital Base,FUERA DE META
+URG-10126,2026-10-05,19:14,Día,12,M,ESI 4,Neurológico,80,Alta a Domicilio,NO CRITICO
+URG-10127,2026-10-01,11:07,Día,75,M,ESI 3,Cardiovascular,58,Alta a Domicilio,CUMPLE
+URG-10128,2026-10-21,22:06,Noche,79,M,ESI 4,Trauma / Heridas,119,Alta a Domicilio,NO CRITICO
+URG-10129,2026-10-03,17:29,Día,18,F,ESI 5,Dolor Abdominal,149,Alta a Domicilio,NO CRITICO
+URG-10130,2026-10-02,11:31,Día,48,M,ESI 2,Respiratorio,15,Derivación Hospital Base,CUMPLE
+URG-10131,2026-10-24,18:34,Día,84,M,ESI 3,Neurológico,24,Alta a Domicilio,CUMPLE
+URG-10132,2026-10-16,17:17,Día,13,M,ESI 2,Respiratorio,10,Alta a Domicilio,CUMPLE
+URG-10133,2026-10-12,15:41,Día,59,F,ESI 3,Dolor Abdominal,27,Alta a Domicilio,CUMPLE
+URG-10134,2026-10-07,17:38,Día,17,F,ESI 5,Respiratorio,130,Alta a Domicilio,NO CRITICO
+URG-10135,2026-10-07,6:48,Noche,43,F,ESI 3,Trauma / Heridas,72,Alta a Domicilio,FUERA DE META
+URG-10136,2026-10-26,21:00,Noche,23,M,ESI 3,Otro / Consulta General,28,Alta a Domicilio,CUMPLE
+URG-10137,2026-10-28,1:00,Noche,3,M,ESI 3,Fiebre / Infeccioso,57,Alta a Domicilio,CUMPLE
+URG-10138,2026-10-02,8:26,Día,47,M,ESI 3,Neurológico,45,Alta a Domicilio,CUMPLE
+URG-10139,2026-10-04,14:14,Día,59,M,ESI 5,Respiratorio,178,Alta a Domicilio,NO CRITICO
+URG-10140,2026-10-01,5:30,Noche,92,M,ESI 4,Trauma / Heridas,53,Alta a Domicilio,NO CRITICO
+URG-10141,2026-10-03,21:20,Noche,49,M,ESI 4,Respiratorio,75,Abandono / No espera,NO CRITICO
+URG-10142,2026-10-17,11:32,Día,84,F,ESI 4,Respiratorio,119,Alta a Domicilio,NO CRITICO
+URG-10143,2026-10-25,16:55,Día,44,M,ESI 3,Trauma / Heridas,29,Hospitalización,CUMPLE
+URG-10144,2026-10-13,13:06,Día,20,M,ESI 3,Dolor Abdominal,31,Alta a Domicilio,CUMPLE
+URG-10145,2026-10-16,6:53,Noche,72,F,ESI 2,Trauma / Heridas,16,Hospitalización,FUERA DE META
+URG-10146,2026-10-31,16:21,Día,7,M,ESI 4,Dolor Abdominal,115,Abandono / No espera,NO CRITICO
+URG-10147,2026-10-20,11:06,Día,29,M,ESI 4,Respiratorio,114,Alta a Domicilio,NO CRITICO
+URG-10148,2026-10-12,20:23,Noche,78,F,ESI 2,Cardiovascular,18,Alta a Domicilio,FUERA DE META
+URG-10149,2026-10-27,18:01,Día,45,M,ESI 3,Neurológico,34,Alta a Domicilio,CUMPLE
+URG-10150,2026-10-28,8:42,Día,12,F,ESI 3,Respiratorio,55,Alta a Domicilio,CUMPLE
+URG-10151,2026-10-07,12:29,Día,73,M,ESI 3,Dolor Abdominal,61,Alta a Domicilio,FUERA DE META
+URG-10152,2026-10-29,4:10,Noche,57,M,ESI 4,Respiratorio,50,Alta a Domicilio,NO CRITICO
+URG-10153,2026-10-16,16:26,Día,56,M,ESI 3,Fiebre / Infeccioso,22,Alta a Domicilio,CUMPLE
+URG-10154,2026-10-22,18:31,Día,77,M,ESI 3,Dolor Abdominal,29,Alta a Domicilio,CUMPLE
+URG-10155,2026-10-07,11:13,Día,16,M,ESI 4,Fiebre / Infeccioso,67,Alta a Domicilio,NO CRITICO
+URG-10156,2026-10-24,13:08,Día,10,M,ESI 3,Neurológico,47,Alta a Domicilio,CUMPLE
+URG-10157,2026-10-24,3:01,Noche,74,M,ESI 3,Respiratorio,40,Alta a Domicilio,CUMPLE
+URG-10158,2026-10-21,13:07,Día,89,M,ESI 3,Otro / Consulta General,25,Derivación Hospital Base,CUMPLE
+URG-10159,2026-10-03,14:06,Día,51,F,ESI 3,Trauma / Heridas,48,Hospitalización,CUMPLE
+URG-10160,2026-10-24,12:21,Día,68,F,ESI 4,Respiratorio,111,Alta a Domicilio,NO CRITICO
+URG-10161,2026-10-29,19:22,Día,14,F,ESI 4,Fiebre / Infeccioso,48,Alta a Domicilio,NO CRITICO
+URG-10162,2026-10-07,9:09,Día,60,M,ESI 4,Cardiovascular,52,Alta a Domicilio,NO CRITICO
+URG-10163,2026-10-25,16:43,Día,20,M,ESI 5,Trauma / Heridas,127,Alta a Domicilio,NO CRITICO
+URG-10164,2026-10-16,14:19,Día,40,F,ESI 4,Trauma / Heridas,75,Alta a Domicilio,NO CRITICO
+URG-10165,2026-10-02,5:53,Noche,79,F,ESI 3,Cardiovascular,74,Alta a Domicilio,FUERA DE META
+URG-10166,2026-10-13,14:35,Día,74,M,ESI 5,Neurológico,55,Alta a Domicilio,NO CRITICO
+URG-10167,2026-10-11,16:32,Día,92,M,ESI 3,Respiratorio,21,Alta a Domicilio,CUMPLE
+URG-10168,2026-10-21,9:15,Día,47,F,ESI 4,Otro / Consulta General,97,Alta a Domicilio,NO CRITICO
+URG-10169,2026-10-10,13:49,Día,9,M,ESI 3,Trauma / Heridas,65,Alta a Domicilio,FUERA DE META
+URG-10170,2026-10-18,18:18,Día,43,F,ESI 3,Fiebre / Infeccioso,53,Alta a Domicilio,CUMPLE
+URG-10171,2026-10-22,8:22,Día,17,M,ESI 3,Cardiovascular,57,Alta a Domicilio,CUMPLE
+URG-10172,2026-10-31,7:35,Noche,86,F,ESI 3,Fiebre / Infeccioso,72,Alta a Domicilio,FUERA DE META
+URG-10173,2026-10-31,18:43,Día,3,M,ESI 5,Respiratorio,153,Alta a Domicilio,NO CRITICO
+URG-10174,2026-10-06,22:21,Noche,20,F,ESI 5,Trauma / Heridas,117,Alta a Domicilio,NO CRITICO
+URG-10175,2026-10-28,19:32,Día,85,F,ESI 4,Fiebre / Infeccioso,97,Alta a Domicilio,NO CRITICO
+URG-10176,2026-10-25,17:38,Día,57,F,ESI 3,Respiratorio,59,Alta a Domicilio,CUMPLE
+URG-10177,2026-10-12,18:15,Día,69,F,ESI 5,Cardiovascular,159,Alta a Domicilio,NO CRITICO
+URG-10178,2026-10-31,19:30,Día,37,M,ESI 5,Respiratorio,157,Alta a Domicilio,NO CRITICO
+URG-10179,2026-10-17,15:10,Día,7,M,ESI 4,Fiebre / Infeccioso,47,Alta a Domicilio,NO CRITICO
+URG-10180,2026-10-28,12:59,Día,21,F,ESI 2,Neurológico,12,Hospitalización,CUMPLE
+URG-10181,2026-10-29,15:53,Día,45,M,ESI 3,Otro / Consulta General,29,Derivación Hospital Base,CUMPLE
+URG-10182,2026-10-14,4:32,Noche,29,M,ESI 3,Dolor Abdominal,25,Alta a Domicilio,CUMPLE
+URG-10183,2026-10-30,7:45,Noche,37,F,ESI 4,Fiebre / Infeccioso,57,Alta a Domicilio,NO CRITICO
+URG-10184,2026-10-16,18:08,Día,11,F,ESI 4,Trauma / Heridas,108,Alta a Domicilio,NO CRITICO
+URG-10185,2026-10-07,20:35,Noche,37,F,ESI 5,Cardiovascular,168,Alta a Domicilio,NO CRITICO
+URG-10186,2026-10-04,4:26,Noche,64,F,ESI 4,Cardiovascular,48,Alta a Domicilio,NO CRITICO
+URG-10187,2026-10-01,17:36,Día,79,F,ESI 3,Respiratorio,42,Alta a Domicilio,CUMPLE
+URG-10188,2026-10-19,13:42,Día,68,F,ESI 4,Trauma / Heridas,76,Alta a Domicilio,NO CRITICO
+URG-10189,2026-10-26,23:35,Noche,33,M,ESI 2,Cardiovascular,17,Derivación Hospital Base,FUERA DE META
+URG-10190,2026-10-12,19:22,Día,18,M,ESI 3,Cardiovascular,21,Alta a Domicilio,CUMPLE
+URG-10191,2026-10-18,12:41,Día,81,M,ESI 3,Fiebre / Infeccioso,44,Alta a Domicilio,CUMPLE
+URG-10192,2026-10-05,5:49,Noche,26,F,ESI 5,Respiratorio,111,Alta a Domicilio,NO CRITICO
+URG-10193,2026-10-11,21:32,Noche,5,M,ESI 3,Fiebre / Infeccioso,50,Alta a Domicilio,CUMPLE
+URG-10194,2026-10-07,11:55,Día,16,M,ESI 4,Fiebre / Infeccioso,72,Alta a Domicilio,NO CRITICO
+URG-10195,2026-10-14,21:47,Noche,64,F,ESI 3,Otro / Consulta General,41,Alta a Domicilio,CUMPLE
+URG-10196,2026-10-12,21:33,Noche,56,F,ESI 3,Respiratorio,47,Alta a Domicilio,CUMPLE
+URG-10197,2026-10-27,9:18,Día,40,M,ESI 3,Respiratorio,57,Alta a Domicilio,CUMPLE
+URG-10198,2026-10-23,13:44,Día,79,M,ESI 3,Trauma / Heridas,61,Derivación Hospital Base,FUERA DE META
+URG-10199,2026-10-09,17:50,Día,66,M,ESI 5,Respiratorio,148,Alta a Domicilio,NO CRITICO
+URG-10200,2026-10-22,9:01,Día,5,M,ESI 3,Cardiovascular,65,Alta a Domicilio,FUERA DE META
+URG-10201,2026-10-08,19:23,Día,87,F,ESI 3,Otro / Consulta General,17,Alta a Domicilio,CUMPLE
+URG-10202,2026-10-12,12:48,Día,32,M,ESI 2,Respiratorio,13,Alta a Domicilio,CUMPLE
+URG-10203,2026-10-01,18:31,Día,31,F,ESI 3,Gineco-Obstétrico,22,Alta a Domicilio,CUMPLE
+URG-10204,2026-10-07,23:18,Noche,18,F,ESI 4,Otro / Consulta General,65,Alta a Domicilio,NO CRITICO
+URG-10205,2026-10-15,9:45,Día,86,M,ESI 3,Respiratorio,58,Alta a Domicilio,CUMPLE
+URG-10206,2026-10-03,16:18,Día,66,M,ESI 5,Fiebre / Infeccioso,89,Alta a Domicilio,NO CRITICO
+URG-10207,2026-10-07,19:15,Día,60,M,ESI 4,Respiratorio,100,Alta a Domicilio,NO CRITICO
+URG-10208,2026-10-18,8:56,Día,53,M,ESI 2,Dolor Abdominal,18,Alta a Domicilio,FUERA DE META
+URG-10209,2026-10-03,8:20,Día,17,M,ESI 4,Trauma / Heridas,117,Alta a Domicilio,NO CRITICO
+URG-10210,2026-10-25,16:37,Día,16,F,ESI 3,Otro / Consulta General,42,Alta a Domicilio,CUMPLE
+URG-10211,2026-10-10,9:20,Día,11,M,ESI 5,Respiratorio,177,Alta a Domicilio,NO CRITICO
+URG-10212,2026-10-21,22:17,Noche,76,F,ESI 2,Respiratorio,21,Alta a Domicilio,FUERA DE META
+URG-10213,2026-10-05,9:39,Día,4,F,ESI 4,Cardiovascular,102,Alta a Domicilio,NO CRITICO
+URG-10214,2026-10-31,17:36,Día,80,M,ESI 3,Respiratorio,51,Alta a Domicilio,CUMPLE
+URG-10215,2026-10-16,21:34,Noche,88,F,ESI 3,Otro / Consulta General,50,Alta a Domicilio,CUMPLE
+URG-10216,2026-10-15,6:03,Noche,44,F,ESI 3,Dolor Abdominal,49,Alta a Domicilio,CUMPLE
+URG-10217,2026-10-11,20:20,Noche,48,F,ESI 4,Fiebre / Infeccioso,91,Alta a Domicilio,NO CRITICO
+URG-10218,2026-10-04,12:29,Día,50,M,ESI 2,Cardiovascular,4,Alta a Domicilio,CUMPLE
+URG-10219,2026-10-14,10:55,Día,21,F,ESI 5,Fiebre / Infeccioso,125,Alta a Domicilio,NO CRITICO
+URG-10220,2026-10-17,14:56,Día,31,M,ESI 3,Respiratorio,40,Alta a Domicilio,CUMPLE
+URG-10221,2026-10-12,4:18,Noche,33,F,ESI 3,Gineco-Obstétrico,61,Alta a Domicilio,FUERA DE META
+URG-10222,2026-10-28,7:08,Noche,6,M,ESI 5,Neurológico,163,Alta a Domicilio,NO CRITICO
+URG-10223,2026-10-19,16:23,Día,71,M,ESI 3,Respiratorio,47,Alta a Domicilio,CUMPLE
+URG-10224,2026-10-20,18:07,Día,19,M,ESI 2,Respiratorio,13,Hospitalización,CUMPLE
+URG-10225,2026-10-17,13:02,Día,20,M,ESI 2,Respiratorio,18,Derivación Hospital Base,FUERA DE META
+URG-10226,2026-10-17,8:59,Día,76,M,ESI 4,Respiratorio,108,Alta a Domicilio,NO CRITICO
+URG-10227,2026-10-27,15:31,Día,43,M,ESI 4,Dolor Abdominal,32,Alta a Domicilio,NO CRITICO
+URG-10228,2026-10-14,16:50,Día,34,M,ESI 5,Fiebre / Infeccioso,51,Abandono / No espera,NO CRITICO
+URG-10229,2026-10-26,22:37,Noche,22,M,ESI 4,Neurológico,114,Alta a Domicilio,NO CRITICO
+URG-10230,2026-10-24,17:53,Día,74,F,ESI 3,Fiebre / Infeccioso,30,Derivación Hospital Base,CUMPLE
+URG-10231,2026-10-04,9:28,Día,53,F,ESI 3,Respiratorio,59,Alta a Domicilio,CUMPLE
+URG-10232,2026-10-20,21:55,Noche,67,F,ESI 4,Neurológico,130,Alta a Domicilio,NO CRITICO
+URG-10233,2026-10-11,23:30,Noche,69,M,ESI 3,Dolor Abdominal,31,Alta a Domicilio,CUMPLE
+URG-10234,2026-10-12,17:55,Día,79,M,ESI 4,Cardiovascular,118,Alta a Domicilio,NO CRITICO
+URG-10235,2026-10-31,10:35,Día,91,M,ESI 3,Otro / Consulta General,34,Alta a Domicilio,CUMPLE
+URG-10236,2026-10-23,14:30,Día,37,M,ESI 3,Otro / Consulta General,65,Alta a Domicilio,FUERA DE META
+URG-10237,2026-10-22,15:57,Día,6,M,ESI 5,Fiebre / Infeccioso,82,Alta a Domicilio,NO CRITICO
+URG-10238,2026-10-23,6:59,Noche,26,F,ESI 3,Dolor Abdominal,50,Hospitalización,CUMPLE
+URG-10239,2026-10-09,21:44,Noche,32,F,ESI 3,Respiratorio,67,Alta a Domicilio,FUERA DE META
+URG-10240,2026-10-29,15:40,Día,13,M,ESI 3,Respiratorio,36,Alta a Domicilio,CUMPLE
+URG-10241,2026-10-05,0:35,Noche,84,M,ESI 5,Respiratorio,181,Alta a Domicilio,NO CRITICO
+URG-10242,2026-10-31,11:18,Día,17,F,ESI 4,Gineco-Obstétrico,41,Alta a Domicilio,NO CRITICO
+URG-10243,2026-10-06,13:53,Día,26,F,ESI 3,Gineco-Obstétrico,40,Derivación Hospital Base,CUMPLE
+URG-10244,2026-10-31,20:18,Noche,43,F,ESI 4,Respiratorio,112,Alta a Domicilio,NO CRITICO
+URG-10245,2026-10-21,15:31,Día,35,M,ESI 5,Respiratorio,174,Alta a Domicilio,NO CRITICO
+URG-10246,2026-10-04,12:46,Día,44,F,ESI 3,Dolor Abdominal,26,Hospitalización,CUMPLE
+URG-10247,2026-10-19,17:12,Día,66,M,ESI 3,Fiebre / Infeccioso,40,Alta a Domicilio,CUMPLE
+URG-10248,2026-10-13,17:11,Día,34,F,ESI 5,Trauma / Heridas,108,Alta a Domicilio,NO CRITICO
+URG-10249,2026-10-15,19:21,Día,84,M,ESI 3,Neurológico,15,Alta a Domicilio,CUMPLE
+URG-10250,2026-10-08,5:07,Noche,89,M,ESI 3,Respiratorio,63,Alta a Domicilio,FUERA DE META
+URG-10251,2026-10-30,22:23,Noche,20,M,ESI 4,Respiratorio,57,Alta a Domicilio,NO CRITICO
+URG-10252,2026-10-20,12:44,Día,32,F,ESI 3,Trauma / Heridas,49,Alta a Domicilio,CUMPLE
+URG-10253,2026-10-20,20:05,Noche,73,F,ESI 3,Trauma / Heridas,43,Alta a Domicilio,CUMPLE
+URG-10254,2026-10-27,16:32,Día,67,M,ESI 3,Trauma / Heridas,25,Alta a Domicilio,CUMPLE
+URG-10255,2026-10-22,10:37,Día,44,F,ESI 3,Gineco-Obstétrico,43,Alta a Domicilio,CUMPLE
+URG-10256,2026-10-14,14:03,Día,51,F,ESI 3,Cardiovascular,34,Alta a Domicilio,CUMPLE
+URG-10257,2026-10-01,18:37,Día,61,F,ESI 2,Trauma / Heridas,4,Hospitalización,CUMPLE
+URG-10258,2026-10-14,9:08,Día,48,M,ESI 4,Otro / Consulta General,112,Abandono / No espera,NO CRITICO
+URG-10259,2026-10-13,14:58,Día,16,M,ESI 5,Dolor Abdominal,79,Alta a Domicilio,NO CRITICO
+URG-10260,2026-10-18,13:08,Día,39,F,ESI 4,Respiratorio,30,Alta a Domicilio,NO CRITICO
+URG-10261,2026-10-24,15:34,Día,20,M,ESI 3,Respiratorio,44,Alta a Domicilio,CUMPLE
+URG-10262,2026-10-30,20:48,Noche,27,F,ESI 2,Respiratorio,5,Hospitalización,CUMPLE
+URG-10263,2026-10-20,2:38,Noche,52,F,ESI 4,Fiebre / Infeccioso,71,Alta a Domicilio,NO CRITICO
+URG-10264,2026-10-18,10:55,Día,74,F,ESI 4,Respiratorio,67,Alta a Domicilio,NO CRITICO
+URG-10265,2026-10-20,19:52,Día,53,F,ESI 3,Dolor Abdominal,24,Alta a Domicilio,CUMPLE
+URG-10266,2026-10-02,16:37,Día,46,F,ESI 4,Gineco-Obstétrico,110,Alta a Domicilio,NO CRITICO
+URG-10267,2026-10-12,22:42,Noche,53,M,ESI 3,Trauma / Heridas,64,Alta a Domicilio,FUERA DE META
+URG-10268,2026-10-13,9:34,Día,60,F,ESI 3,Fiebre / Infeccioso,34,Derivación Hospital Base,CUMPLE
+URG-10269,2026-10-18,13:26,Día,27,M,ESI 3,Respiratorio,30,Alta a Domicilio,CUMPLE
+URG-10270,2026-10-03,21:54,Noche,7,F,ESI 3,Trauma / Heridas,73,Alta a Domicilio,FUERA DE META
+URG-10271,2026-10-22,16:02,Día,62,F,ESI 4,Respiratorio,105,Alta a Domicilio,NO CRITICO
+URG-10272,2026-10-30,12:58,Día,32,M,ESI 1,Dolor Abdominal,0,Derivación Hospital Base,CUMPLE
+URG-10273,2026-10-23,10:58,Día,60,M,ESI 3,Dolor Abdominal,33,Alta a Domicilio,CUMPLE
+URG-10274,2026-10-12,11:23,Día,41,M,ESI 3,Trauma / Heridas,21,Derivación Hospital Base,CUMPLE
+URG-10275,2026-10-12,11:02,Día,34,F,ESI 4,Respiratorio,48,Alta a Domicilio,NO CRITICO
+URG-10276,2026-10-19,16:26,Día,73,M,ESI 3,Respiratorio,29,Hospitalización,CUMPLE
+URG-10277,2026-10-16,16:43,Día,59,M,ESI 3,Fiebre / Infeccioso,46,Alta a Domicilio,CUMPLE
+URG-10278,2026-10-26,12:08,Día,68,F,ESI 4,Trauma / Heridas,99,Alta a Domicilio,NO CRITICO
+URG-10279,2026-10-28,6:52,Noche,81,F,ESI 4,Fiebre / Infeccioso,92,Alta a Domicilio,NO CRITICO
+URG-10280,2026-10-23,9:13,Día,85,M,ESI 3,Dolor Abdominal,54,Alta a Domicilio,CUMPLE
+URG-10281,2026-10-01,15:26,Día,65,F,ESI 1,Cardiovascular,2,Derivación Hospital Base,CUMPLE
+URG-10282,2026-10-22,13:58,Día,30,F,ESI 3,Gineco-Obstétrico,48,Alta a Domicilio,CUMPLE
+URG-10283,2026-10-17,11:22,Día,59,M,ESI 3,Dolor Abdominal,38,Alta a Domicilio,CUMPLE
+URG-10284,2026-10-23,10:43,Día,12,F,ESI 4,Respiratorio,113,Alta a Domicilio,NO CRITICO
+URG-10285,2026-10-13,16:03,Día,56,M,ESI 4,Neurológico,40,Alta a Domicilio,NO CRITICO
+URG-10286,2026-10-11,16:54,Día,28,F,ESI 5,Gineco-Obstétrico,55,Alta a Domicilio,NO CRITICO
+URG-10287,2026-10-23,20:30,Noche,17,F,ESI 3,Gineco-Obstétrico,63,Alta a Domicilio,FUERA DE META
+URG-10288,2026-10-28,11:13,Día,39,F,ESI 4,Fiebre / Infeccioso,80,Alta a Domicilio,NO CRITICO
+URG-10289,2026-10-08,16:54,Día,23,F,ESI 3,Gineco-Obstétrico,36,Hospitalización,CUMPLE
+URG-10290,2026-10-23,18:32,Día,30,M,ESI 4,Dolor Abdominal,42,Alta a Domicilio,NO CRITICO
+URG-10291,2026-10-11,16:39,Día,82,F,ESI 5,Dolor Abdominal,128,Alta a Domicilio,NO CRITICO
+URG-10292,2026-10-15,14:22,Día,11,M,ESI 3,Dolor Abdominal,26,Alta a Domicilio,CUMPLE
+URG-10293,2026-10-10,19:45,Día,41,M,ESI 2,Respiratorio,7,Hospitalización,CUMPLE
+URG-10294,2026-10-03,0:19,Noche,12,F,ESI 3,Fiebre / Infeccioso,26,Alta a Domicilio,CUMPLE
+URG-10295,2026-10-15,16:32,Día,77,F,ESI 3,Respiratorio,37,Alta a Domicilio,CUMPLE
+URG-10296,2026-10-11,20:00,Noche,74,F,ESI 3,Dolor Abdominal,25,Alta a Domicilio,CUMPLE
+URG-10297,2026-10-22,13:08,Día,22,F,ESI 3,Dolor Abdominal,24,Alta a Domicilio,CUMPLE
+URG-10298,2026-10-14,11:50,Día,59,F,ESI 2,Cardiovascular,18,Hospitalización,FUERA DE META
+URG-10299,2026-10-10,0:25,Noche,57,M,ESI 3,Cardiovascular,71,Alta a Domicilio,FUERA DE META
+URG-10300,2026-10-27,19:41,Día,62,F,ESI 5,Respiratorio,127,Alta a Domicilio,NO CRITICO
+URG-10301,2026-10-31,13:20,Día,42,F,ESI 3,Neurológico,46,Alta a Domicilio,CUMPLE
+URG-10302,2026-10-27,19:23,Día,60,F,ESI 2,Trauma / Heridas,8,Alta a Domicilio,CUMPLE
+URG-10303,2026-10-07,14:18,Día,18,M,ESI 4,Respiratorio,82,Alta a Domicilio,NO CRITICO
+URG-10304,2026-10-08,11:09,Día,77,M,ESI 4,Fiebre / Infeccioso,39,Alta a Domicilio,NO CRITICO
+URG-10305,2026-10-13,15:59,Día,90,M,ESI 5,Neurológico,54,Alta a Domicilio,NO CRITICO
+URG-10306,2026-10-18,16:58,Día,83,F,ESI 2,Trauma / Heridas,14,Derivación Hospital Base,CUMPLE
+URG-10307,2026-10-19,23:43,Noche,14,M,ESI 4,Otro / Consulta General,82,Alta a Domicilio,NO CRITICO
+URG-10308,2026-10-09,10:47,Día,58,F,ESI 3,Trauma / Heridas,51,Alta a Domicilio,CUMPLE
+URG-10309,2026-10-15,19:37,Día,14,M,ESI 4,Respiratorio,33,Alta a Domicilio,NO CRITICO
+URG-10310,2026-10-30,22:07,Noche,44,M,ESI 4,Neurológico,84,Alta a Domicilio,NO CRITICO
+URG-10311,2026-10-07,15:22,Día,41,M,ESI 3,Trauma / Heridas,59,Alta a Domicilio,CUMPLE
+URG-10312,2026-10-02,19:07,Día,67,F,ESI 2,Cardiovascular,8,Hospitalización,CUMPLE
+URG-10313,2026-10-06,12:27,Día,24,F,ESI 5,Respiratorio,148,Alta a Domicilio,NO CRITICO
+URG-10314,2026-10-14,13:47,Día,50,M,ESI 4,Respiratorio,105,Alta a Domicilio,NO CRITICO
+URG-10315,2026-10-07,10:48,Día,69,F,ESI 4,Fiebre / Infeccioso,103,Alta a Domicilio,NO CRITICO
+URG-10316,2026-10-11,10:07,Día,77,M,ESI 3,Fiebre / Infeccioso,48,Alta a Domicilio,CUMPLE
+URG-10317,2026-10-13,16:22,Día,79,M,ESI 3,Trauma / Heridas,26,Alta a Domicilio,CUMPLE
+URG-10318,2026-10-22,8:07,Día,66,F,ESI 3,Respiratorio,38,Alta a Domicilio,CUMPLE
+URG-10319,2026-10-20,8:24,Día,72,F,ESI 3,Trauma / Heridas,49,Alta a Domicilio,CUMPLE
+URG-10320,2026-10-10,8:20,Día,63,F,ESI 4,Cardiovascular,75,Alta a Domicilio,NO CRITICO
+URG-10321,2026-10-27,13:35,Día,54,M,ESI 3,Trauma / Heridas,58,Alta a Domicilio,CUMPLE
+URG-10322,2026-10-15,14:05,Día,5,M,ESI 4,Fiebre / Infeccioso,58,Alta a Domicilio,NO CRITICO
+URG-10323,2026-10-18,11:49,Día,71,M,ESI 3,Neurológico,64,Alta a Domicilio,FUERA DE META
+URG-10324,2026-10-19,8:49,Día,57,F,ESI 3,Otro / Consulta General,49,Alta a Domicilio,CUMPLE
+URG-10325,2026-10-14,7:53,Noche,34,M,ESI 4,Dolor Abdominal,44,Alta a Domicilio,NO CRITICO
+URG-10326,2026-10-27,7:55,Noche,76,F,ESI 5,Fiebre / Infeccioso,120,Alta a Domicilio,NO CRITICO
+URG-10327,2026-10-28,18:40,Día,27,F,ESI 3,Cardiovascular,65,Hospitalización,FUERA DE META
+URG-10328,2026-10-19,12:17,Día,38,M,ESI 4,Respiratorio,120,Alta a Domicilio,NO CRITICO
+URG-10329,2026-10-31,20:57,Noche,8,M,ESI 4,Respiratorio,136,Abandono / No espera,NO CRITICO
+URG-10330,2026-10-28,17:44,Día,87,F,ESI 4,Dolor Abdominal,71,Alta a Domicilio,NO CRITICO
+URG-10331,2026-10-05,16:17,Día,52,F,ESI 4,Dolor Abdominal,39,Alta a Domicilio,NO CRITICO
+URG-10332,2026-10-09,18:56,Día,12,F,ESI 3,Otro / Consulta General,35,Alta a Domicilio,CUMPLE
+URG-10333,2026-10-15,17:44,Día,28,M,ESI 3,Respiratorio,49,Derivación Hospital Base,CUMPLE
+URG-10334,2026-10-27,10:17,Día,73,F,ESI 3,Dolor Abdominal,50,Hospitalización,CUMPLE
+URG-10335,2026-10-26,12:43,Día,3,M,ESI 4,Respiratorio,110,Alta a Domicilio,NO CRITICO
+URG-10336,2026-10-28,9:29,Día,21,M,ESI 1,Cardiovascular,1,Derivación Hospital Base,CUMPLE
+URG-10337,2026-10-29,11:41,Día,7,F,ESI 3,Respiratorio,57,Alta a Domicilio,CUMPLE
+URG-10338,2026-10-10,18:48,Día,1,F,ESI 3,Cardiovascular,60,Alta a Domicilio,CUMPLE
+URG-10339,2026-10-03,8:14,Día,16,M,ESI 3,Trauma / Heridas,15,Derivación Hospital Base,CUMPLE
+URG-10340,2026-10-14,18:30,Día,41,F,ESI 2,Trauma / Heridas,6,Hospitalización,CUMPLE
+URG-10341,2026-10-10,8:49,Día,9,F,ESI 4,Fiebre / Infeccioso,112,Alta a Domicilio,NO CRITICO
+URG-10342,2026-10-01,16:10,Día,53,F,ESI 3,Neurológico,55,Alta a Domicilio,CUMPLE
+URG-10343,2026-10-15,20:05,Noche,45,M,ESI 5,Respiratorio,91,Abandono / No espera,NO CRITICO
+URG-10344,2026-10-11,19:15,Día,89,M,ESI 3,Respiratorio,50,Alta a Domicilio,CUMPLE
+URG-10345,2026-10-28,17:19,Día,38,M,ESI 3,Cardiovascular,27,Alta a Domicilio,CUMPLE
+URG-10346,2026-10-26,21:15,Noche,68,F,ESI 3,Respiratorio,51,Hospitalización,CUMPLE
+URG-10347,2026-10-01,23:59,Noche,47,M,ESI 3,Dolor Abdominal,73,Alta a Domicilio,FUERA DE META
+URG-10348,2026-10-06,19:49,Día,8,F,ESI 2,Cardiovascular,9,Alta a Domicilio,CUMPLE
+URG-10349,2026-10-13,15:40,Día,11,M,ESI 4,Fiebre / Infeccioso,84,Alta a Domicilio,NO CRITICO
+URG-10350,2026-10-18,17:17,Día,51,M,ESI 2,Dolor Abdominal,7,Derivación Hospital Base,CUMPLE
+URG-10351,2026-10-25,20:43,Noche,8,F,ESI 4,Dolor Abdominal,95,Alta a Domicilio,NO CRITICO
+URG-10352,2026-10-30,13:29,Día,16,F,ESI 4,Respiratorio,115,Alta a Domicilio,NO CRITICO
+URG-10353,2026-10-05,18:10,Día,22,M,ESI 3,Dolor Abdominal,48,Alta a Domicilio,CUMPLE
+URG-10354,2026-10-24,19:17,Día,55,M,ESI 4,Respiratorio,33,Alta a Domicilio,NO CRITICO
+URG-10355,2026-10-03,11:36,Día,8,M,ESI 4,Trauma / Heridas,95,Alta a Domicilio,NO CRITICO
+URG-10356,2026-10-19,9:10,Día,30,F,ESI 3,Respiratorio,51,Alta a Domicilio,CUMPLE
+URG-10357,2026-10-01,3:55,Noche,5,F,ESI 1,Respiratorio,1,Derivación Hospital Base,CUMPLE
+URG-10358,2026-10-30,18:41,Día,35,M,ESI 3,Dolor Abdominal,41,Hospitalización,CUMPLE
+URG-10359,2026-10-19,12:32,Día,52,F,ESI 4,Respiratorio,58,Alta a Domicilio,NO CRITICO
+URG-10360,2026-10-15,20:49,Noche,2,M,ESI 4,Dolor Abdominal,110,Alta a Domicilio,NO CRITICO
+URG-10361,2026-10-10,16:19,Día,26,M,ESI 4,Dolor Abdominal,77,Alta a Domicilio,NO CRITICO
+URG-10362,2026-10-18,19:15,Día,70,F,ESI 3,Otro / Consulta General,16,Alta a Domicilio,CUMPLE
+URG-10363,2026-10-27,18:00,Día,14,M,ESI 5,Respiratorio,141,Alta a Domicilio,NO CRITICO
+URG-10364,2026-10-08,13:03,Día,6,F,ESI 5,Respiratorio,116,Alta a Domicilio,NO CRITICO
+URG-10365,2026-10-29,20:26,Noche,75,F,ESI 4,Dolor Abdominal,135,Alta a Domicilio,NO CRITICO
+URG-10366,2026-10-05,17:25,Día,38,F,ESI 2,Respiratorio,7,Hospitalización,CUMPLE
+URG-10367,2026-10-11,21:25,Noche,35,M,ESI 4,Neurológico,80,Alta a Domicilio,NO CRITICO
+URG-10368,2026-10-31,10:49,Día,58,F,ESI 4,Respiratorio,43,Alta a Domicilio,NO CRITICO
+URG-10369,2026-10-14,8:22,Día,34,M,ESI 5,Respiratorio,123,Alta a Domicilio,NO CRITICO
+URG-10370,2026-10-03,9:43,Día,28,F,ESI 3,Neurológico,53,Hospitalización,CUMPLE
+URG-10371,2026-10-11,9:45,Día,87,F,ESI 3,Dolor Abdominal,47,Alta a Domicilio,CUMPLE
+URG-10372,2026-10-27,23:01,Noche,13,F,ESI 5,Fiebre / Infeccioso,202,Alta a Domicilio,NO CRITICO
+URG-10373,2026-10-26,19:07,Día,52,F,ESI 1,Dolor Abdominal,1,Hospitalización,CUMPLE
+URG-10374,2026-10-21,22:05,Noche,3,F,ESI 4,Dolor Abdominal,144,Abandono / No espera,NO CRITICO
+URG-10375,2026-10-07,21:28,Noche,16,M,ESI 4,Respiratorio,148,Alta a Domicilio,NO CRITICO
+URG-10376,2026-10-15,4:59,Noche,4,M,ESI 4,Fiebre / Infeccioso,90,Alta a Domicilio,NO CRITICO
+URG-10377,2026-10-14,9:13,Día,5,F,ESI 5,Dolor Abdominal,159,Alta a Domicilio,NO CRITICO
+URG-10378,2026-10-20,10:18,Día,20,F,ESI 3,Gineco-Obstétrico,45,Alta a Domicilio,CUMPLE
+URG-10379,2026-10-05,13:41,Día,92,M,ESI 5,Trauma / Heridas,49,Alta a Domicilio,NO CRITICO
+URG-10380,2026-10-18,19:22,Día,24,M,ESI 5,Trauma / Heridas,144,Alta a Domicilio,NO CRITICO
+URG-10381,2026-10-20,10:57,Día,75,M,ESI 4,Dolor Abdominal,90,Abandono / No espera,NO CRITICO
+URG-10382,2026-10-06,7:42,Noche,29,F,ESI 3,Trauma / Heridas,70,Alta a Domicilio,FUERA DE META
+URG-10383,2026-10-26,13:59,Día,76,F,ESI 4,Fiebre / Infeccioso,52,Alta a Domicilio,NO CRITICO
+URG-10384,2026-10-24,18:58,Día,73,F,ESI 4,Neurológico,75,Abandono / No espera,NO CRITICO
+URG-10385,2026-10-27,23:56,Noche,5,M,ESI 5,Trauma / Heridas,104,Alta a Domicilio,NO CRITICO
+URG-10386,2026-10-08,16:01,Día,17,F,ESI 3,Respiratorio,54,Alta a Domicilio,CUMPLE
+URG-10387,2026-10-06,21:54,Noche,15,F,ESI 4,Respiratorio,58,Alta a Domicilio,NO CRITICO
+URG-10388,2026-10-28,12:04,Día,44,F,ESI 3,Otro / Consulta General,40,Alta a Domicilio,CUMPLE
+URG-10389,2026-10-05,23:46,Noche,23,M,ESI 5,Fiebre / Infeccioso,184,Alta a Domicilio,NO CRITICO
+URG-10390,2026-10-18,18:59,Día,49,F,ESI 4,Dolor Abdominal,115,Alta a Domicilio,NO CRITICO
+URG-10391,2026-10-23,11:11,Día,73,M,ESI 4,Otro / Consulta General,103,Alta a Domicilio,NO CRITICO
+URG-10392,2026-10-20,12:51,Día,19,M,ESI 5,Respiratorio,71,Alta a Domicilio,NO CRITICO
+URG-10393,2026-10-03,10:20,Día,43,F,ESI 3,Gineco-Obstétrico,20,Alta a Domicilio,CUMPLE
+URG-10394,2026-10-07,10:04,Día,7,F,ESI 3,Fiebre / Infeccioso,61,Alta a Domicilio,FUERA DE META
+URG-10395,2026-10-24,13:10,Día,70,M,ESI 5,Trauma / Heridas,141,Alta a Domicilio,NO CRITICO
+URG-10396,2026-10-27,14:55,Día,58,F,ESI 4,Fiebre / Infeccioso,58,Alta a Domicilio,NO CRITICO
+URG-10397,2026-10-28,2:01,Noche,22,M,ESI 3,Otro / Consulta General,24,Hospitalización,CUMPLE
+URG-10398,2026-10-06,18:35,Día,91,M,ESI 5,Otro / Consulta General,131,Alta a Domicilio,NO CRITICO
+URG-10399,2026-10-31,17:38,Día,27,M,ESI 5,Respiratorio,70,Abandono / No espera,NO CRITICO
+URG-10400,2026-10-14,18:46,Día,31,M,ESI 5,Trauma / Heridas,117,Alta a Domicilio,NO CRITICO
+URG-10401,2026-10-13,16:53,Día,12,M,ESI 3,Respiratorio,15,Alta a Domicilio,CUMPLE
+URG-10402,2026-10-22,17:30,Día,11,M,ESI 3,Respiratorio,25,Alta a Domicilio,CUMPLE
+URG-10403,2026-10-04,11:25,Día,39,F,ESI 3,Gineco-Obstétrico,31,Alta a Domicilio,CUMPLE
+URG-10404,2026-10-29,13:11,Día,29,M,ESI 3,Dolor Abdominal,44,Hospitalización,CUMPLE
+URG-10405,2026-10-19,5:48,Noche,70,M,ESI 4,Respiratorio,125,Alta a Domicilio,NO CRITICO
+URG-10406,2026-10-25,16:35,Día,61,F,ESI 2,Respiratorio,18,Hospitalización,FUERA DE META
+URG-10407,2026-10-13,21:45,Noche,58,F,ESI 2,Respiratorio,9,Hospitalización,CUMPLE
+URG-10408,2026-10-06,22:51,Noche,26,M,ESI 3,Respiratorio,25,Derivación Hospital Base,CUMPLE
+URG-10409,2026-10-21,8:38,Día,39,F,ESI 3,Gineco-Obstétrico,19,Alta a Domicilio,CUMPLE
+URG-10410,2026-10-18,12:17,Día,22,F,ESI 3,Gineco-Obstétrico,15,Alta a Domicilio,CUMPLE
+URG-10411,2026-10-05,16:37,Día,37,F,ESI 4,Otro / Consulta General,43,Alta a Domicilio,NO CRITICO
+URG-10412,2026-10-29,12:26,Día,5,M,ESI 3,Cardiovascular,51,Alta a Domicilio,CUMPLE
+URG-10413,2026-10-13,8:38,Día,89,M,ESI 4,Dolor Abdominal,80,Alta a Domicilio,NO CRITICO
+URG-10414,2026-10-24,14:17,Día,36,M,ESI 5,Respiratorio,122,Alta a Domicilio,NO CRITICO
+URG-10415,2026-10-28,18:06,Día,42,M,ESI 5,Respiratorio,121,Alta a Domicilio,NO CRITICO
+URG-10416,2026-10-14,16:05,Día,67,M,ESI 3,Respiratorio,41,Hospitalización,CUMPLE
+URG-10417,2026-10-27,5:50,Noche,18,M,ESI 3,Dolor Abdominal,52,Hospitalización,CUMPLE
+URG-10418,2026-10-17,20:01,Noche,32,F,ESI 3,Fiebre / Infeccioso,32,Alta a Domicilio,CUMPLE
+URG-10419,2026-10-02,21:45,Noche,82,M,ESI 3,Dolor Abdominal,49,Derivación Hospital Base,CUMPLE
+URG-10420,2026-10-22,2:23,Noche,76,M,ESI 3,Trauma / Heridas,75,Alta a Domicilio,FUERA DE META
+URG-10421,2026-10-12,9:57,Día,4,M,ESI 3,Fiebre / Infeccioso,20,Alta a Domicilio,CUMPLE
+URG-10422,2026-10-06,20:49,Noche,35,F,ESI 5,Fiebre / Infeccioso,117,Alta a Domicilio,NO CRITICO
+URG-10423,2026-10-17,1:49,Noche,83,F,ESI 5,Neurológico,181,Alta a Domicilio,NO CRITICO
+URG-10424,2026-10-26,0:16,Noche,55,M,ESI 4,Otro / Consulta General,131,Alta a Domicilio,NO CRITICO
+URG-10425,2026-10-28,12:16,Día,75,M,ESI 3,Dolor Abdominal,48,Alta a Domicilio,CUMPLE
+URG-10426,2026-10-17,23:53,Noche,39,M,ESI 4,Trauma / Heridas,116,Alta a Domicilio,NO CRITICO
+URG-10427,2026-10-16,5:17,Noche,25,M,ESI 4,Fiebre / Infeccioso,73,Alta a Domicilio,NO CRITICO
+URG-10428,2026-10-25,10:03,Día,85,M,ESI 4,Fiebre / Infeccioso,106,Alta a Domicilio,NO CRITICO
+URG-10429,2026-10-05,18:41,Día,50,M,ESI 3,Dolor Abdominal,41,Alta a Domicilio,CUMPLE
+URG-10430,2026-10-19,18:36,Día,86,M,ESI 4,Dolor Abdominal,58,Alta a Domicilio,NO CRITICO
+URG-10431,2026-10-10,20:53,Noche,61,F,ESI 4,Trauma / Heridas,77,Alta a Domicilio,NO CRITICO
+URG-10432,2026-10-09,18:35,Día,84,M,ESI 4,Respiratorio,117,Alta a Domicilio,NO CRITICO
+URG-10433,2026-10-12,10:55,Día,34,M,ESI 3,Fiebre / Infeccioso,36,Alta a Domicilio,CUMPLE
+URG-10434,2026-10-15,20:30,Noche,25,M,ESI 2,Trauma / Heridas,7,Derivación Hospital Base,CUMPLE
+URG-10435,2026-10-28,18:33,Día,26,F,ESI 3,Respiratorio,24,Alta a Domicilio,CUMPLE
+URG-10436,2026-10-19,21:29,Noche,63,F,ESI 3,Fiebre / Infeccioso,31,Alta a Domicilio,CUMPLE
+URG-10437,2026-10-06,11:03,Día,63,F,ESI 1,Neurológico,1,Derivación Hospital Base,CUMPLE
+URG-10438,2026-10-25,7:39,Noche,50,M,ESI 3,Trauma / Heridas,47,Alta a Domicilio,CUMPLE
+URG-10439,2026-10-18,10:23,Día,16,F,ESI 5,Gineco-Obstétrico,180,Alta a Domicilio,NO CRITICO
+URG-10440,2026-10-21,18:14,Día,50,F,ESI 4,Dolor Abdominal,46,Alta a Domicilio,NO CRITICO
+URG-10441,2026-10-10,9:52,Día,88,M,ESI 2,Respiratorio,13,Alta a Domicilio,CUMPLE
+URG-10442,2026-10-11,23:31,Noche,3,M,ESI 3,Respiratorio,80,Alta a Domicilio,FUERA DE META
+URG-10443,2026-10-24,23:13,Noche,47,F,ESI 4,Trauma / Heridas,61,Alta a Domicilio,NO CRITICO
+URG-10444,2026-10-26,3:56,Noche,77,F,ESI 4,Fiebre / Infeccioso,119,Abandono / No espera,NO CRITICO
+URG-10445,2026-10-22,7:53,Noche,71,F,ESI 1,Respiratorio,3,Hospitalización,CUMPLE
+URG-10446,2026-10-23,9:44,Día,85,F,ESI 4,Respiratorio,83,Alta a Domicilio,NO CRITICO
+URG-10447,2026-10-20,16:08,Día,33,F,ESI 3,Gineco-Obstétrico,47,Alta a Domicilio,CUMPLE
+URG-10448,2026-10-04,15:38,Día,46,F,ESI 3,Dolor Abdominal,48,Alta a Domicilio,CUMPLE
+URG-10449,2026-10-10,9:35,Día,31,M,ESI 3,Respiratorio,45,Alta a Domicilio,CUMPLE
+URG-10450,2026-10-22,7:07,Noche,66,F,ESI 4,Cardiovascular,59,Alta a Domicilio,NO CRITICO
+URG-10451,2026-10-24,7:16,Noche,60,M,ESI 4,Trauma / Heridas,77,Alta a Domicilio,NO CRITICO
+URG-10452,2026-10-27,9:02,Día,55,M,ESI 4,Dolor Abdominal,116,Alta a Domicilio,NO CRITICO
+URG-10453,2026-10-04,20:56,Noche,46,M,ESI 2,Trauma / Heridas,10,Alta a Domicilio,CUMPLE
+URG-10454,2026-10-31,17:56,Día,15,F,ESI 4,Dolor Abdominal,73,Alta a Domicilio,NO CRITICO
+URG-10455,2026-10-31,14:53,Día,15,F,ESI 3,Fiebre / Infeccioso,41,Alta a Domicilio,CUMPLE
+URG-10456,2026-10-24,5:54,Noche,73,M,ESI 3,Dolor Abdominal,57,Alta a Domicilio,CUMPLE
+URG-10457,2026-10-06,17:49,Día,62,F,ESI 3,Respiratorio,58,Derivación Hospital Base,CUMPLE
+URG-10458,2026-10-04,20:28,Noche,86,F,ESI 2,Respiratorio,21,Alta a Domicilio,FUERA DE META
+URG-10459,2026-10-17,15:44,Día,45,M,ESI 4,Trauma / Heridas,61,Alta a Domicilio,NO CRITICO
+URG-10460,2026-10-21,13:53,Día,15,F,ESI 4,Gineco-Obstétrico,108,Alta a Domicilio,NO CRITICO
+URG-10461,2026-10-06,15:30,Día,42,M,ESI 4,Fiebre / Infeccioso,39,Alta a Domicilio,NO CRITICO
+URG-10462,2026-10-09,4:14,Noche,11,F,ESI 3,Dolor Abdominal,72,Alta a Domicilio,FUERA DE META
+URG-10463,2026-10-26,16:05,Día,84,M,ESI 4,Trauma / Heridas,45,Alta a Domicilio,NO CRITICO
+URG-10464,2026-10-13,13:35,Día,66,M,ESI 3,Fiebre / Infeccioso,65,Alta a Domicilio,FUERA DE META
+URG-10465,2026-10-21,17:21,Día,43,M,ESI 3,Respiratorio,29,Alta a Domicilio,CUMPLE
+URG-10466,2026-10-20,16:45,Día,85,F,ESI 4,Neurológico,44,Alta a Domicilio,NO CRITICO
+URG-10467,2026-10-11,12:40,Día,90,M,ESI 5,Dolor Abdominal,178,Alta a Domicilio,NO CRITICO
+URG-10468,2026-10-29,9:08,Día,33,F,ESI 4,Neurológico,82,Alta a Domicilio,NO CRITICO
+URG-10469,2026-10-07,8:54,Día,92,F,ESI 3,Trauma / Heridas,65,Alta a Domicilio,FUERA DE META
+URG-10470,2026-10-25,13:59,Día,59,M,ESI 4,Cardiovascular,45,Alta a Domicilio,NO CRITICO
+URG-10471,2026-10-31,15:31,Día,66,M,ESI 1,Trauma / Heridas,3,Derivación Hospital Base,CUMPLE
+URG-10472,2026-10-30,9:37,Día,85,M,ESI 3,Fiebre / Infeccioso,21,Alta a Domicilio,CUMPLE
+URG-10473,2026-10-29,12:56,Día,36,F,ESI 3,Otro / Consulta General,59,Alta a Domicilio,CUMPLE
+URG-10474,2026-10-11,22:28,Noche,90,M,ESI 4,Respiratorio,117,Alta a Domicilio,NO CRITICO
+URG-10475,2026-10-11,18:59,Día,88,M,ESI 3,Respiratorio,28,Alta a Domicilio,CUMPLE
+URG-10476,2026-10-22,8:45,Día,91,M,ESI 4,Otro / Consulta General,94,Alta a Domicilio,NO CRITICO
+URG-10477,2026-10-12,16:37,Día,55,M,ESI 4,Cardiovascular,83,Alta a Domicilio,NO CRITICO
+URG-10478,2026-10-17,7:24,Noche,21,M,ESI 3,Cardiovascular,32,Derivación Hospital Base,CUMPLE
+URG-10479,2026-10-22,11:53,Día,58,M,ESI 2,Cardiovascular,4,Hospitalización,CUMPLE
+URG-10480,2026-10-28,17:35,Día,31,M,ESI 4,Neurológico,101,Alta a Domicilio,NO CRITICO
+URG-10481,2026-10-26,19:18,Día,54,M,ESI 4,Respiratorio,78,Abandono / No espera,NO CRITICO
+URG-10482,2026-10-22,11:35,Día,82,F,ESI 2,Cardiovascular,17,Derivación Hospital Base,FUERA DE META
+URG-10483,2026-10-21,12:37,Día,38,F,ESI 3,Cardiovascular,64,Alta a Domicilio,FUERA DE META
+URG-10484,2026-10-22,6:11,Noche,36,M,ESI 4,Respiratorio,45,Alta a Domicilio,NO CRITICO
+URG-10485,2026-10-05,9:54,Día,6,F,ESI 3,Dolor Abdominal,60,Alta a Domicilio,CUMPLE
+URG-10486,2026-10-11,16:49,Día,74,M,ESI 5,Cardiovascular,122,Alta a Domicilio,NO CRITICO
+URG-10487,2026-10-03,19:20,Día,65,F,ESI 3,Otro / Consulta General,48,Alta a Domicilio,CUMPLE
+URG-10488,2026-10-18,15:05,Día,36,F,ESI 3,Gineco-Obstétrico,57,Alta a Domicilio,CUMPLE
+URG-10489,2026-10-07,22:39,Noche,15,F,ESI 3,Otro / Consulta General,72,Alta a Domicilio,FUERA DE META
+URG-10490,2026-10-15,10:41,Día,49,M,ESI 4,Cardiovascular,35,Alta a Domicilio,NO CRITICO
+URG-10491,2026-10-31,8:16,Día,66,M,ESI 3,Dolor Abdominal,48,Hospitalización,CUMPLE
+URG-10492,2026-10-15,14:18,Día,13,F,ESI 5,Respiratorio,176,Alta a Domicilio,NO CRITICO
+URG-10493,2026-10-31,19:34,Día,14,M,ESI 1,Trauma / Heridas,1,Hospitalización,CUMPLE
+URG-10494,2026-10-27,18:47,Día,4,F,ESI 4,Cardiovascular,39,Alta a Domicilio,NO CRITICO
+URG-10495,2026-10-11,3:04,Noche,53,M,ESI 2,Trauma / Heridas,12,Hospitalización,CUMPLE
+URG-10496,2026-10-21,13:20,Día,90,F,ESI 1,Respiratorio,0,Derivación Hospital Base,CUMPLE
+URG-10497,2026-10-12,21:06,Noche,37,F,ESI 3,Neurológico,58,Alta a Domicilio,CUMPLE
+URG-10498,2026-10-15,13:52,Día,18,F,ESI 4,Trauma / Heridas,98,Alta a Domicilio,NO CRITICO
+URG-10499,2026-10-26,19:34,Día,2,M,ESI 3,Cardiovascular,34,Alta a Domicilio,CUMPLE
+URG-10500,2026-10-18,8:02,Día,27,M,ESI 1,Respiratorio,0,Derivación Hospital Base,CUMPLE
